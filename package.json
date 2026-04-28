@@ -1,0 +1,20 @@
+{
+  "name": "openrouter-sdk-poc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "timeoutMs": "node dist/timeout.js",
+    "abortController": "node dist/abortController.js"
+  },
+  "author": "Woofenator",
+  "description": "Proof of concept for sdk bug",
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.12.22",
+    "dotenv": "^17.4.2"
+  }
+}
